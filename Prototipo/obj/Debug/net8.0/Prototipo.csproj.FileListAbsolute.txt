@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Prototipo\Prototipo\bin\Debug\net8.0\Prototipo.exe
+C:\Users\user\source\repos\Prototipo\Prototipo\bin\Debug\net8.0\Prototipo.deps.json
+C:\Users\user\source\repos\Prototipo\Prototipo\bin\Debug\net8.0\Prototipo.runtimeconfig.json
+C:\Users\user\source\repos\Prototipo\Prototipo\bin\Debug\net8.0\Prototipo.dll
+C:\Users\user\source\repos\Prototipo\Prototipo\bin\Debug\net8.0\Prototipo.pdb
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.AssemblyInfo.cs
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.dll
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\refint\Prototipo.dll
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.pdb
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\Prototipo.genruntimeconfig.cache
+C:\Users\user\source\repos\Prototipo\Prototipo\obj\Debug\net8.0\ref\Prototipo.dll
